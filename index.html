@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Enterprise Workflow Automation Platform</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="Navegacao principal">
+        <a class="brand" href="#overview" aria-label="Workflow Automation Platform">
+          <span class="brand-mark">WA</span>
+          <span>
+            <strong>WorkflowOps</strong>
+            <small>Automation Platform</small>
+          </span>
+        </a>
+
+        <nav class="nav-list">
+          <a class="nav-item active" href="#overview" data-route="overview">
+            <span data-icon="activity"></span>
+            Operacoes
+          </a>
+          <a class="nav-item" href="#workflows" data-route="workflows">
+            <span data-icon="workflow"></span>
+            Workflows
+          </a>
+          <a class="nav-item" href="#clients" data-route="clients">
+            <span data-icon="users"></span>
+            Clientes
+          </a>
+          <a class="nav-item" href="#monitoring" data-route="monitoring">
+            <span data-icon="radar"></span>
+            Monitoramento
+          </a>
+        </nav>
+
+        <section class="sidebar-panel">
+          <p class="eyebrow">Stack</p>
+          <div class="stack-list">
+            <span>Python</span>
+            <span>n8n</span>
+            <span>Azure</span>
+            <span>REST APIs</span>
+            <span>PostgreSQL</span>
+          </div>
+        </section>
+      </aside>
+
+      <main class="main-content">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow">Central de automacao empresarial</p>
+            <h1>Enterprise Workflow Automation Platform</h1>
+          </div>
+          <div class="topbar-actions">
+            <button class="icon-button" type="button" aria-label="Sincronizar" title="Sincronizar" id="syncButton">
+              <span data-icon="refresh"></span>
+            </button>
+            <a class="primary-button" href="#clients">
+              <span data-icon="users"></span>
+              Clientes
+            </a>
+          </div>
+        </header>
+
+        <section class="route active" id="overview" aria-labelledby="overview-title">
+          <div class="hero-grid">
+            <article class="hero-panel">
+              <div class="hero-copy">
+                <p class="eyebrow">Aprovacoes, integracoes e processamento</p>
+                <h2 id="overview-title">Processos operacionais conectados em uma unica plataforma.</h2>
+                <p>
+                  Plataforma centralizada para orquestrar automacoes com n8n, servicos Python,
+                  APIs corporativas, bancos de dados, email e aplicacoes empresariais.
+                </p>
+              </div>
+              <div class="automation-map" aria-label="Mapa visual das integracoes">
+                <div class="map-node source">ERP</div>
+                <div class="map-line line-a"></div>
+                <div class="map-node engine">n8n</div>
+                <div class="map-line line-b"></div>
+                <div class="map-node service">Python</div>
+                <div class="map-line line-c"></div>
+                <div class="map-node data">PostgreSQL</div>
+                <div class="map-node mail">Email</div>
+                <div class="map-node cloud">Azure</div>
+              </div>
+            </article>
+
+            <div class="metric-grid" aria-label="Indicadores principais">
+              <article class="metric-card">
+                <span class="metric-icon" data-icon="zap"></span>
+                <strong>74%</strong>
+                <p>reducao de tarefas manuais</p>
+              </article>
+              <article class="metric-card">
+                <span class="metric-icon" data-icon="clock"></span>
+                <strong>11.8k</strong>
+                <p>execucoes mensais</p>
+              </article>
+              <article class="metric-card">
+                <span class="metric-icon" data-icon="shield"></span>
+                <strong>99.7%</strong>
+                <p>fluxos concluidos sem falha</p>
+              </article>
+              <article class="metric-card">
+                <span class="metric-icon" data-icon="chart"></span>
+                <strong>36</strong>
+                <p>sistemas integrados</p>
+              </article>
+            </div>
+          </div>
+
+          <section class="section-band">
+            <div class="section-heading">
+              <p class="eyebrow">Highlights</p>
+              <h2>O que a plataforma entrega</h2>
+            </div>
+            <div class="highlight-grid">
+              <article>
+                <span data-icon="workflow"></span>
+                <h3>Automacoes com n8n</h3>
+                <p>Fluxos de aprovacao, validacao, notificacao e processamento conectados a servicos Python sob demanda.</p>
+              </article>
+              <article>
+                <span data-icon="plug"></span>
+                <h3>Integracoes corporativas</h3>
+                <p>APIs REST, bancos PostgreSQL, email transacional, sistemas internos e aplicacoes empresariais.</p>
+              </article>
+              <article>
+                <span data-icon="eye"></span>
+                <h3>Visibilidade operacional</h3>
+                <p>Monitoramento, relatorios e trilhas de execucao para acompanhar gargalos e SLAs em tempo real.</p>
+              </article>
+            </div>
+          </section>
+        </section>
+
+        <section class="route" id="workflows" aria-labelledby="workflows-title">
+          <div class="section-heading">
+            <p class="eyebrow">Orquestracao</p>
+            <h2 id="workflows-title">Workflows em producao</h2>
+          </div>
+          <div class="workflow-board" id="workflowBoard"></div>
+        </section>
+
+        <section class="route" id="clients" aria-labelledby="clients-title">
+          <div class="clients-header">
+            <div>
+              <p class="eyebrow">Clientes</p>
+              <h2 id="clients-title">Carteira corporativa integrada</h2>
+            </div>
+            <div class="search-wrap">
+              <span data-icon="search"></span>
+              <input id="clientSearch" type="search" placeholder="Buscar cliente, setor ou status" aria-label="Buscar cliente" />
+            </div>
+          </div>
+
+          <div class="client-summary" aria-label="Resumo de clientes">
+            <article>
+              <span data-icon="building"></span>
+              <strong>18</strong>
+              <p>contas ativas</p>
+            </article>
+            <article>
+              <span data-icon="route"></span>
+              <strong>142</strong>
+              <p>fluxos dedicados</p>
+            </article>
+            <article>
+              <span data-icon="check"></span>
+              <strong>96%</strong>
+              <p>SLA medio</p>
+            </article>
+          </div>
+
+          <div class="clients-layout">
+            <div class="client-list" id="clientList"></div>
+            <aside class="client-profile" id="clientProfile" aria-live="polite"></aside>
+          </div>
+        </section>
+
+        <section class="route" id="monitoring" aria-labelledby="monitoring-title">
+          <div class="section-heading">
+            <p class="eyebrow">Observabilidade</p>
+            <h2 id="monitoring-title">Monitoramento e relatorios</h2>
+          </div>
+          <div class="monitoring-grid">
+            <article class="report-panel">
+              <h3>Saude dos fluxos</h3>
+              <div class="bar-list">
+                <span style="--value: 92%">Aprovacoes financeiras</span>
+                <span style="--value: 87%">Onboarding de clientes</span>
+                <span style="--value: 79%">Processamento de pedidos</span>
+                <span style="--value: 96%">Notificacoes executivas</span>
+              </div>
+            </article>
+            <article class="event-feed">
+              <h3>Eventos recentes</h3>
+              <ul id="eventFeed"></ul>
+            </article>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
