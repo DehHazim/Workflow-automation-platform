@@ -1,6 +1,17 @@
 # Enterprise Workflow Automation Platform
 
-Plataforma web demonstrativa para uma central de automacao empresarial. O projeto apresenta uma experiencia de produto para orquestrar workflows, visualizar indicadores operacionais, acompanhar clientes e monitorar execucoes.
+Projeto de uma plataforma empresarial de automacao de workflows, criada para centralizar processos operacionais, integracoes entre sistemas, aprovacoes automatizadas, monitoramento e relatorios.
+
+## Linguagens e tecnologias
+
+- HTML
+- CSS
+- JavaScript
+- Python
+- n8n
+- Azure
+- REST APIs
+- PostgreSQL
 
 ## Destaques
 
@@ -9,14 +20,6 @@ Plataforma web demonstrativa para uma central de automacao empresarial. O projet
 - Fluxos de aprovacao e processamento que reduzem trabalho operacional manual.
 - Pagina elegante de clientes com busca, perfil, KPIs e carteira integrada.
 - Monitoramento e relatorios para visibilidade de processos e SLAs.
-
-## Tecnologias representadas
-
-- Python
-- n8n
-- Azure
-- REST APIs
-- PostgreSQL
 
 ## Como executar
 
